@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="green_primary">#678D58</color>
+    <color name="green_light">#76E957</color> <color name="matcha_top_gradient">#5CA030</color>
+    <color name="matcha_bottom_gradient">#9CE075</color>
+
+    <color name="matcha_text_white">#FFFFFF</color>
+    <color name="matcha_text_footer">#E8F5E9</color>
+
+    <color name="gray_light">#F0F4F0</color>
+</resources>

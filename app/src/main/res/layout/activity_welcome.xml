@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    tools:context=".WelcomeActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="30dp">
+
+        <FrameLayout
+            android:layout_width="180dp"
+            android:layout_height="180dp"
+            android:layout_marginBottom="40dp">
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_circle_gradient_circle" />
+
+            <View
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:layout_gravity="center"
+                android:background="@drawable/bg_ring_white" />
+
+            <ImageView
+                android:id="@+id/imgCheck"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ceklis"
+                android:scaleType="fitCenter" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/tvTitleSuccess"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Welcome\nAboard!"
+            android:textAlignment="center"
+            android:fontFamily="sans-serif-medium"
+            android:textSize="36sp"
+            android:textColor="#76E957"
+            android:lineSpacingMultiplier="0.9"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginHorizontal="20dp"
+            android:text="Congratulations! Your account has\nbeen successfully created. You are\nnow ready to explore the best\nmatcha."
+            android:textAlignment="center"
+            android:fontFamily="sans-serif"
+            android:textSize="16sp"
+            android:textColor="#678D58"
+            android:lineSpacingMultiplier="1.2"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnStartExploring"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:layout_marginTop="60dp"
+            android:text="Start Exploring Now →"
+            android:textAllCaps="false"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:cornerRadius="20dp"
+            android:backgroundTint="#76E957"
+            android:textColor="#FFFFFF"
+            app:elevation="4dp" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
